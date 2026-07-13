@@ -1,0 +1,107 @@
+[
+  {
+    "id": "1",
+    "nombre": "Set Órbita metálica",
+    "precio": "35.000",
+    "descripcion": "Uñas press-on con fecto cromado azul oscuro con inspiración galáctica.",
+    "img": "img/Starburst Metallic Chrome Galaxy Dark Blue Nails, Cyber Y2K.png"
+  },
+  {
+    "id": "2",
+    "nombre": "Set Bruja de la medianoche",
+    "precio": "40.000",
+    "descripcion": "Uñas press-on con estética oscura y celestial.",
+    "img": "img/dark night spider nails.png"
+  },
+  {
+    "id": "3",
+    "nombre": "Set Noche celestial, cisne y lirios",
+    "precio": "48.000",
+    "descripcion": "Uñas press-on con diseño artístico de estilo Dark Academia y místico.",
+    "img": "img/Celestial Swan Moon, Star Constellation & Lily of the Valley Dark Academia Midnight Blue Nails.png"
+  },
+  {
+    "id": "4",
+    "nombre": "Set Hechizo Amatista de la lechuza",
+    "precio": "28.000",
+    "descripcion": "Uñas press-on con estilo místico, fantástico y barroco, unificadas bajo una temática nocturna de búhos y galaxias.",
+    "img": "img/Midnight Owl Press Purple Galaxy & Moon.png"
+  },
+  {
+    "id":"5",
+    "nombre":"Set Mariposa en Hielo Perlado",
+    "precio": "26.000",
+    "descripcion": "Uñas press-on con diseño delicado y futurista. Mezcla una estética suave y elegante con detalles metálicos que recuerdan alas brillando bajo luz fría.",
+    "img": "img/butterfly blue nails.png"
+  },
+  {
+    "id": "6",
+    "nombre": "Set Primavera Encantada en Menta",
+    "precio":"38.000",
+    "descripcion": "Uñas press-on combina una estética natural y delicada con acabados perlados y detalles dorados. Al combinarlo con un color menta suave transmite frescura, calma y elegancia",
+    "img": "img/Mint Green Butterfly, Flower Elegant Pearl Green Nails, Gold Butterfly nails.png"
+  },
+  {
+    "id": "7",
+    "nombre": "Set Destello de Mariposa Plateado",
+    "precio": "28.000",
+    "descripcion": "El equilibrio perfecto entre la pureza y el brillo eterno. Un diseño de ensueño con flores de cristal tridimensionales, lazos de plata y mariposas que capturan la luz con cada movimiento.",
+    "img": "img/white and grey butterfly nails.jpg"
+  },
+  {
+    "id": "8",
+    "nombre": "Set Perla marina iridiscente",
+    "precio": "40.000",
+    "descripcion": "Inspirado en tesoros del mar y joyería marina, este set mezcla texturas de conchas, perlas y acabados iridiscentes para crear un diseño sofisticado y etéreo. Evoca playas luminosas, sirenas y elementos oceánicos.",
+    "img": "img/ocean white gold nails.png"
+  },
+  {
+    "id": "9",
+    "nombre":"Set Brisa de Sakura",
+    "precio":"27.000",
+    "descripcion": "Un diseño etéreo y romántico que combina la delicadeza traslúcida del rosa con el arte esculpido en 3D, donde pétalos de sakura y alas de cristal parecen cobrar vida sobre tus manos.",
+    "img": "img/pearl and flower pink nails.png"
+  },
+  {
+    "id": "10",
+    "nombre":"Set Amor de Tulipanes",
+    "precio": "20.000",
+    "descripcion": "Uñas press-on con diseño sutil y ultrafemenino donde los tulipanes florecen en relieve de oro rosa, combinados con la magia traslúcida del efecto ojo de gato para un brillo sutil y magnético.",
+    "img": "img/tulip nails.png"
+  },
+  {
+    "id": "11",
+    "nombre": "Set Barroco Real",
+    "precio": "32.000",
+    "descripcion": "Un set majestuoso que evoca la opulencia de un palacio barroco, fusionando la dulzura del rosa con intrincadas joyas doradas, encajes hechos arte y cristales facetados que brillan con luz propia.",
+    "img": "img/royal pink nails.jpg"
+  },
+  {
+    "id": "12",
+    "nombre": "Set Destello Mariposa Perlado",
+    "precio": "22.000",
+    "descripcion": "Este conjunto fusiona la delicadeza etérea de mariposas tridimensionales de cristal con la sofisticación moderna de la plata cromada creando una obra de arte femenina y futurista en tus manos.",
+    "img": "img/classy pink butterfly.png"
+  },
+  {
+    "id": "13",
+    "nombre": "Set Rocío de Rosas Acuarela",
+    "precio": "22.000",
+    "descripcion": "Este conjunto entrelaza el encanto nostálgico de las rosas pintadas a acuarela con destellos de purpurina fina y delicadas enredaderas de plata, logrando un diseño romántico, fresco y resplandeciente.",
+    "img": "img/simple floral pink nails.jpg"
+  },
+  {
+    "id":"14",
+    "nombre": "Set Elengancia de los Lirios del Valle",
+    "precio": "28.000",
+    "descripcion": "Este set rinde homenaje a la pureza de los lirios de los valles, entrelazando la frescura botánica del verde musgo con marcos de oro líquido y perlas que coronan un diseño digno de un cuento de hadas vintage.",
+    "img": "img/lily of the valley white nails.png"
+  },
+  {
+    "id": "15",
+    "nombre": "Set Alas élficas",
+    "precio": "35.000",
+    "descripcion": "Este set transporta tus manos a un reino de fantasía donde majestuosas mariposas de cristal y hojas de ginkgo biloba cobran vida entre, destellos de oro líquido y un verde esmeralda hipnotizante.",
+    "img": "img/green butterfly leafy nails.png"
+  }
+]

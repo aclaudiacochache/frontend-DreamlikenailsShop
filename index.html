@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather@300;900&display=swap" rel="stylesheet"> 
+    <link rel="stylesheet" href="./css/styles.css"/>
+    <title>Tienda by Aye</title>
+</head>
+
+<body>
+
+  <header>
+    <div class="div-logo">
+      <a href="./index.html" class="logo">LOGO</a>
+    </div>
+    <!--<nav class="header-nav">
+      </ul>
+        <li>
+            <a href="./index.html">Home</a>
+        </li>
+        <li>
+            <a href="./pages/contacto.html">Contacto</a>
+        </li>-->
+        <div class="header-derecha">
+
+        <a href="./pages/carrito.html" class="carrito-icono">
+            🛒
+            <span id="contador-carrito" class="contador-carrito">0</span>
+        </a>
+
+        <button id="menu-btn" class="menu-btn">
+            ☰
+        </button>
+
+    </div>
+
+  </header>
+
+    <nav id="menu" class="menu-desplegable">
+
+    <a href="./index.html">Home</a>
+    <a href="./pages/contacto.html">Contacto</a>
+    <a href="./pages/carrito.html">Mi carrito</a>
+
+    </nav>
+    
+  </header>
+
+
+    <main>
+
+        <section class="bienvenida">
+        <h1 class="titulo-home text-secondary">
+            Bienvenido a la tienda
+        </h1>
+
+        <p class="parrafo">
+            Donde la fantasía se vuelve alta joyería para tus manos. En nuestra tienda transformamos el ensueño en sets de uñas postizas artesanales y reutilizables. Nos especializamos en técnicas avanzadas, relieves en 3D y micro-pintura de alta complejidad, inspirándonos en mundos mágicos y texturas de la naturaleza. Cuidamos minuciosamente cada trazo porque creemos en el poder de los detalles, pero jamás en lo sobrecargado: cada set es una obra de arte armónica, sofisticada y perfectamente equilibrada. No llevas solo un diseño, lucís una micro-escultura lista para destacar.
+        </p>
+        </section>
+
+        <section>
+            <h2 class="titulo-productos text-secondary">Nuestros productos</h2>
+            <div id="contenedor-tarjetas" class="contenedor-tarjetas">
+
+                <!--<article class="card text-dark">
+                    <img src="./img/Starburst Metallic Chrome Galaxy Dark Blue Nails, Cyber Y2K.png" alt="Set de 10 uñas press on con estética futurista y espacial en una gama de azul oscuro, gris metálico y plateado cromado. Los diseños combinan degradados brillantes con formas minimalistas como estrellas de cuatro puntas, líneas curvas tipo órbitas y detalles de metal líquido en las puntas. El acabado reflectante y las formas suaves crean una apariencia elegante, moderna y inspirada en el espacio.">
+                    <h3>Órbita metálica</h3>
+                    <p>Uñas con estética futurista y espacial</p>
+                    <p>$35.000</p>
+                    <button class="btn bg-secondary text-dark">
+                        Agregar al carrito
+                    </button>
+                </article>
+
+                  <article class="card text-dark">
+                    <img src="./img/dark night spider nails.png" alt="Set de 10 uñas press on con estética oscura y celestial en tonos azul noche, negro, blanco y plateado. Los diseños mezclan estrellas, espirales, lunas, telarañas y una araña decorativa con detalles brillantes y pequeños cristales. El contraste entre colores oscuros y blancos crea una apariencia misteriosa, mágica y ligeramente gótica, inspirada en el espacio y Halloween elegante">
+                    <h3>Bruja de la medianoche</h3>
+                    <p>Uñas press on con estética oscura y celestial</p>
+                    <p>$40.000</p>
+                    <button class="btn bg-secondary text-dark">
+                        Agregar al carrito
+                    </button>
+                </article>
+
+                  <article class="card text-dark">
+                    <img src="./img/Celestial Swan Moon, Star Constellation & Lily of the Valley Dark Academia Midnight Blue Nails.png" alt="Set de 10 uñas press-on con un diseño artístico de estilo Dark Academia y místico, dispuestas en dos filas de cinco. La gama de colores se basa en tonos fríos y profundos como el azul medianoche, el negro azabache y el gris granito , contrastados cálidamente con tonos ámbar translúcido y detalles en oro, plata y blanco perlado . Cada uña presenta un relieve único en 3D: en la fila superior, de izquierda a derecha, se observa una constelación de pedrería plateada, un intrincado filigrana dorado, un cisne blanco tridimensional rodeado de estrellas, una lluvia de estrellas fugaces y una gran perla central; en la fila inferior, destacando una luna creciente plateada, flores de lirio de los valles con pequeñas perlas, un efecto de piedra agrietada con líneas de "kintsugi" dorado, un remolino galáctico de color ámbar y blanco, y una segunda constelación plateada. En conjunto, las formas combinan elementos celestiales, naturales y texturas minerales que evocan un cielo nocturno y antiguo.">
+                    <h3>Noche celestial, cisne y lirios</h3>
+                    <p>Uñas press-on con diseño artístico de estilo Dark Academia y místico</p>
+                    <p>$48.000</p>
+                    <button class="btn bg-secondary text-dark">
+                        Agregar al carrito
+                    </button>
+                </article>
+
+                <article class="card text-dark">
+                    <img src="./img/Midnight Owl Press Purple Galaxy & Moon.png" alt="Set de 10 uñas press-on de estilo místico, fantástico y barroco, unificadas bajo una temática nocturna de búhos y galaxias. La gama cromática se centra en una elegante transición de tonos violetas y morados: desde un lila pastel suave y un lavanda cremoso, pasando por un morado amatista profundo y un violeta noche oscuro, complementados con sutiles fondos nude rosados ​​y un deslumbrante relieve en cromo plateado metálico . Las formas combinan el arte tridimensional detallado con texturas etéreas; se aprecian tiernas cabezas de búho esculpidas en 3D con ojos brillantes, delicadas lunas crecientes que acunan a un pequeño búho completo, e intrincados marcos y redes de filigrana plateada que imitan joyería antigua. A estas figuras se suman texturas que simulan nebulosas espaciales difuminadas con destellos de estrellas plateadas, un efecto de cuarzo o piedra jaspeada y líneas finas onduladas que completan una estética mágica, barroca y profundamente detallada.">
+                    <h3>Hechizo Amatista de la lechuza</h3>
+                    <p>Uñas press-on con estilo místico, fantástico y barroco, unificadas bajo una temática nocturna de búhos y galaxias</p>
+                    <p>$28.000</p>
+                    <button class="btn bg-secondary text-dark">
+                        Agregar al carrito
+                    </button>
+                </article>
+
+                <article class="card text-dark">
+                    <img src="./img/butterfly blue nails.png" alt="Set de 10 uñas press-on en tonos celeste hielo, blanco perlado y detalles plateados cromados. El diseño mezcla acabados brillantes y nacarados con formas orgánicas inspiradas en alas de mariposa, líneas fluidas metálicas y pequeñas perlas decorativas. La estética se siente delicada, etérea y elegante, con un aire futurista suave y femenino.">
+                    <h3>Mariposa en Hielo Perlado</h3>
+                    <p>Uñas press-on con diseño delicado y futurista inspirado en mariposas, hielo y joyería plateada. Mezcla una estética suave y elegante con detalles metálicos que recuerdan alas brillando bajo luz fría.</p>
+                    <p>$26.000</p>
+                    <button class="btn bg-secondary text-dark">
+                        Agregar al carrito
+                    </button>
+                </article>
+
+                <article class="card text-dark">
+                    <img src="./img/Mint Green Butterfly, Flower Elegant Pearl Green Nails, Gold Butterfly nails.png" alt="Set de 10 uñas press-on en tonos verde menta perlado y blanco lechoso, con detalles dorados delicados. El diseño mezcla flores en relieve, texturas onduladas y mariposas estilizadas con acabado metálico dorado. La combinación de colores suaves y brillos nacarados crea una estética fresca, elegante y etérea.">
+                    <h3>Primavera Encantada en Menta</h3>
+                    <p>Este set combina una estética natural y delicada con acabados perlados y detalles dorados que recuerdan joyería fina. Al combinarlo con un color menta suavetransmite frescura, calma y elegancia femenina.</p>
+                    <p>38.000</p>
+                    <button class="btn bg-secondary text-dark">
+                        Agregar al carrito
+                    </button>
+                </article>
+
+                <article class="card text-dark">
+                    <img src="./img/white and grey butterfly nails.jpg" alt="Set de 10 uñas press-on centrada en un blanco lechoso translúcido y un plateado brillante cargado de purpurina fina, decorado con perlas blancas nacaradas y esferas de metal plateado. Entre sus formas tridimensionales destacan delicadas mariposas de pedrería, grandes lazos delineados con relieve metálico, flores cristalinas de cinco pétalos esculpidas en 3D con centros perlados, y líneas curvas orgánicas que imitan ondas suaves sobre texturas brillantes.">
+                    <h3>Destello de Mariposa Plateado</h3>
+                    <p>El equilibrio perfecto entre la pureza y el brillo eterno. Un diseño de ensueño con flores de cristal tridimensionales, lazos de plata y mariposas que capturan la luz con cada movimiento.</p>
+                    <p>$28.000</p>
+                    <button class="btn bg-secondary text-dark">
+                        Agregar al carrito
+                    </button>
+                </article>
+
+                <article class="card text-dark">
+                    <img src="./img/ocean white gold nails.png" alt="Set de 10 uñas press-on inspirado en el océano, en tonos blanco perlado, marfil y dorado brillante. El diseño incluye conchas marinas, estrellas de mar, perlas y detalles en relieve con acabado nacarado e iridiscente. Las formas suaves y los elementos marinos crean una estética elegante, luminosa y delicada.">
+                    <h3>Perla marina iridiscente</h3>
+                    <p>Inspirado en tesoros del mar y joyería marina, este set mezcla texturas de conchas, perlas y acabados iridiscentes para crear un diseño sofisticado y etéreo. Evoca playas luminosas, sirenas y elementos oceánicos de lujo</p>
+                    <p>$40.000</p>
+                    <button class="btn bg-secondary text-dark">
+                        Agregar al carrito
+                    </button>
+                </article>
+
+                <article class="card text-dark">
+                    <img src="./img/pearl and flower pink nails.png" alt="Set de 10 uñas press-on  de colores es sumamente suave y delicada, basada en un rosa translúcido, blanco lechoso difuminado y detalles en rosa cereza intenso en el centro de las flores, todo decorado con pequeñas perlas blancas y diminutos balines plateados. Se destacan flores de cerezo (sakura) esculpidas en relieve 3D, otras pintadas a mano alzada con pétalos difuminados, y unas alas de mariposa tridimensionales con una textura cristalina y arrugada que abarca toda la uña central.">
+                    <h3>Brisa de Sakura</h3>
+                    <p>Un diseño etéreo y romántico que combina la delicadeza traslúcida del rosa con el arte esculpido en 3D, donde pétalos de sakura y alas de cristal parecen cobrar vida sobre tus manos.</p>
+                    <p>$27.000</p>
+                    <button class="btn bg-secondary text-dark">
+                        Agregar al carrito
+                    </button>
+                </article>
+
+                <article class="card text-dark">
+                    <img src="./img/tulip nails.png" alt="Set de 10 uñas press-on con un diseño minimalista y romántico. Su gama de colores es suave y traslúcida, combinando un blanco lechoso base, un rosa pastel translúcido y un tono rosado con destellos magnéticos (efecto ojo de gato), todo delineado con un elegante relieve en oro rosado cromado. Se destacan estilizados tulipanes dibujados en 3D con bordes metálicos, uñas lisas con un acabado perlado y líneas curvas doradas que cruzan horizontalmente las uñas con brillo magnético.">
+                    <h3>Amor de Tulipanes</h3>
+                    <p>La delicadeza de la primavera hecha joya. Un set sutil y ultrafemenino donde los tulipanes florecen en relieve de oro rosa, combinados con la magia traslúcida del efecto ojo de gato para un brillo sutil y magnético.</p>
+                    <p>$20.000</p>
+                    <button class="btn bg-secondary text-dark">
+                        Agregar al carrito
+                    </button>
+                </article>
+
+                <article class="card text-dark">
+                    <img src="./img/royal pink nails.jpg" alt="Set de 10 uñas press-on sofisticado diseño de estilo "Royal Coquette" y barroco. Su gama de colores es  elegante y majestuosa, combinando una base de rosa  suave, blanco lechoso difuminado en degradado y un sutil acabado perlado, todo enriquecido con un brillante relieve en oro cromado y pedrería en tono rosa viejo y cristales transparentes. Se destacan relieves dorados en forma de arabescos y filigranas reales, delicados lazos esculpidos, una textura que imita un fino encaje victoriano pintado a mano alzada, coronas de perlas clásicas y gemas colgantes en forma de gota y corazones facetados.">
+                    <h3>Barroco Real</h3>
+                    <p>Un set majestuoso que evoca la opulencia de un palacio barroco, fusionando la dulzura del rosa con intrincadas joyas doradas, encajes hechos arte y cristales facetados que brillan con luz propia.</p>
+                    <p>$32.000</p>
+                    <button class="btn bg-secondary text-dark">
+                        Agregar al carrito
+                    </button>
+                </article>
+
+                <article class="card text-dark">
+                    <img src="./img/classy pink butterfly.png" alt="Set de 10 uñas press-on con una base de blanco lechoso perlado traslúcido y un rosa rosa con purpurina fina y efecto magnético ojo de gato, todo decorado con detalles tridimensionales en plata cromada, perlas blancas nacaradas y mariposas de gel translúcido rosa. Se destacan mariposas texturizadas en relieve 3D sobre las uñas blancas, enmarcadas por bucles y líneas de filigrana de cromo plateado metálico que crean un patrón orgánico y fluido. Las uñas de color rosa magnético cuentan con perlas individuales colocadas estratégicamente como acentos.">
+                    <h3>Destello Mariposa Perlado</h3>
+                    <p>Mariposas magnéticas en un jardín de perlas. Este conjunto fusiona la delicadeza etérea de mariposas tridimensionales de cristal con la sofisticación moderna de la plata cromada creando una obra de arte femenina y futurista en tus manos.</p>
+                    <p>$22.000</p>
+                    <button class="btn bg-secondary text-dark">
+                        Agregar al carrito
+                    </button>
+                </article>
+                
+                <article class="card text-dark">
+                    <img src="./img/simple floral pink nails.jpg" alt="Set de 10 uñas press-on con un diseño cottagecore y romántico muy sutil. Su gama de colores es suave, etérea y primaveral, basada en una base de gel nude translúcido cargado de purpurina fina plateada que aporta un brillo de ensueño, combinada con rosas pintadas en un suave tono rosa, pequeñas hojas verdes y un delicado relieve metálico en plata cromada. Se destacan pequeños ramos de rosas difuminados con estilo acuarela a mano alzada, finas líneas curvas plateadas entrelazadas que simulan sutiles enredaderas con micro perlas, y un lazo esculpido en cromo plateado que corona la composición central.">
+                    <h3>Rocío de Rosas Acuarela</h3>
+                    <p>Este conjunto entrelaza el encanto nostálgico de las rosas pintadas a acuarela con destellos de purpurina fina y delicadas enredaderas de plata, logrando un diseño romántico, fresco y resplandeciente.</p>
+                    <p>$22.000</p>
+                    <button class="btn bg-secondary text-dark">
+                        Agregar al carrito
+                    </button>
+                </article>
+
+                <article class="card text-dark">
+                    <img src="./img/lily of the valley white nails.png" alt="Set de 10 uñas press-on con un diseño cottagecore botánico, nostálgico y elegante. Su gama de colores destaca una base de blanco traslúcido, notas de verde musgo y verde oliva en los tallos, combinadas con sutiles pinceladas en rosa pastel y un relieve en oro cromado brillante, todo decorado con perlas blancas y pequeños cristales verdes y rosados. Se destacan pinturas a mano alzada de lirios de los vallesy tulipanes enmarcados por bordes dorados texturizados, un fino lazo esculpido en oro y manchas abstractas de estilo acuarela.">
+                    <h3>Elengancia de los Lirios del Valle</h3>
+                    <p>Este set rinde homenaje a la pureza de los lirios de los valles y la delicadeza de los tulipanes pintados a mano, entrelazando la frescura botánica del verde musgo con marcos de oro líquido y perlas que coronan un diseño digno de un cuento de hadas vintage.</p>
+                    <p>$28.000</p>
+                    <button class="btn bg-secondary text-dark">
+                        Agregar al carrito
+                    </button>
+                </article>
+                
+                <article class="card text-dark">
+                    <img src="./img/green butterfly leafy nails.png" alt="Set de 10 uñas press-on con un diseño élfico, mágico y botánico. Su gama de colores es vibrante, lujosa y mística, centrada en una base de blanco perlado tornasolado con reflejos sutiles de efecto aurora, combinada con un abanico de verdes que va desde la esmeralda profunda hasta el verde manzana translúcido, todo delineado por oro cromado brillante y decorado con cristales transparentes y copos de oro. Entre sus formas tridimensionales destacan imponentes mariposas con alas translúcidas texturizadas que imitan el cristal, hojas estilizadas con nervaduras doradas perfectas, y ramificaciones de líneas finas que simulan filigranas de joyería de fantasía.">
+                    <h3>Alas élficas</h3>
+                    <p>Este set transporta tus manos a un reino de fantasía donde majestuosas mariposas de cristal y hojas de ginkgo biloba cobran vida entre reflejos de aurora boreal, destellos de oro líquido y un verde esmeralda hipnotizante.</p>
+                    <p>$35.000</p>
+                    <button class="btn bg-secondary text-dark">
+                        Agregar al carrito
+                    </button>
+                </article> -->
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Sitio realizado por Ayelen Cochache para Talento Tech 2026</p>
+        <nav>
+            <ul class="footer-list">
+                <li><img src="./img/instagram.png" alt="logo instagram" /></li>
+                <li><img src="./img/WhatsApp.png" alt="logo whatsapp" /></li>
+            </ul>
+        </nav>
+    </footer>
+    
+  <script src="./js/index.js" type="module"></script>
+  <script src="./js/menu.js"></script>  
+</body>
+</html>
